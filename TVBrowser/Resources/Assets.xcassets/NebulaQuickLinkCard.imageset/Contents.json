@@ -1,0 +1,13 @@
+{
+  "images" : [
+    {
+      "filename" : "quick_link_card_800x450.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

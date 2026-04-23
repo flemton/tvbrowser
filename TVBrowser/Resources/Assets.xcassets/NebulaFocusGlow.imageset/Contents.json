@@ -1,0 +1,13 @@
+{
+  "images" : [
+    {
+      "filename" : "focus_glow_620.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
